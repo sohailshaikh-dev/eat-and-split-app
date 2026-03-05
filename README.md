@@ -1,4 +1,4 @@
 # Eat and Split Bill
-## Can be useable between only TWO friends at a Time
+It is used to split the bill between TWO friends at a Time
 
 
